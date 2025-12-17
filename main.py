@@ -11,8 +11,6 @@ def find_coins_greedy(amount):
             amount = amount % coin
     return result
 
-print(f"Жадібний алгоритм: ",find_coins_greedy(113))  # {50: 2, 10: 1, 2: 1, 1: 1}
-
 
 #Функція динамічного програмування
 def find_min_coins(amount):
@@ -47,8 +45,9 @@ def find_min_coins(amount):
 
 
 if __name__ == "__main__":
+    
+    print(f"Жадібний алгоритм: ",find_coins_greedy(113))
     print(f"Динамічне програмування: ", find_min_coins(113))
-
 
     # Порівняння часу виконання жадібного алгоритму та динамічного програмування
     amounts = [15, 60, 113, 129, 130, 200, 500, 999, 1005]
